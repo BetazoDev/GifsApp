@@ -1,4 +1,4 @@
-import { Header } from "./shared/components/Header";
+import { Header } from "./shared/components/CustomHeader";
 import { SearchBar } from "./shared/components/SearchBar";
 import { PreviousSeaches } from "./gif/components/PreviousSeaches";
 import { GifCard } from "./gif/components/GifCard";
